@@ -1,0 +1,20 @@
+{
+  "name": "pygments",
+  "package": "pygments",
+  "version": "1.0.0",
+  "title": "مكتبة pygments — تلوين الشيفرة وإبراز الصياغة للغة APL",
+  "description": "تلوين الشيفرة وإبراز الصياغة. كلمات عربية للغة APL تلف حزمة pygments.",
+  "entry": "pygments_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pygments"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pygments"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pygments"
+}
